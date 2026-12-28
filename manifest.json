@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "DIAGONAL 买家秀",
+  "version": "0.3.8",
+  "description": "整页买家秀与品牌简名。TinyCLIP 本地选图，中文 BGE 提取原评重点及同款注意事项，照片悬停显示。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "offscreen"
+  ],
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "DIAGONAL · 切换整页买家秀"
+  },
+  "host_permissions": [
+    "https://img.alicdn.com/*",
+    "https://gw.alicdn.com/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'none'"
+  }
+}
